@@ -1,0 +1,60 @@
+/* Basic page styling */
+body {
+    background-color: rgb(138, 130, 176);
+    font-family: Arial, sans-serif;
+}
+
+/* Main business card */
+.business-card {
+    width: 350px;
+    background-color: white;
+    padding: 30px;
+    margin-top: 30px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    font-size: 16px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Profile picture */
+.profile-image {
+    max-width: 100%;
+    width: 200px;
+    height: 210px;
+    object-fit: top;
+    border-radius: 50%;
+    border: 4px solid rgb(22, 19, 223);
+}
+
+/* Paragraph spacing */
+p {
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+/* Name */
+.full-name {
+    font-size: 30px;
+    font-weight: bold;
+    color: #04800a;
+}
+
+/* Designation */
+.designation {
+    color: #1c037c;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Company */
+.company {
+    font-weight: bold;
+    color: #131212;
+}
+
+/* Divider */
+hr {
+    border: 1px solid #eadcf3
+}
