@@ -1,0 +1,109 @@
+/* Basic page styling */
+body {
+    background: linear-gradient(135deg, #562bb2, #22073b);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 40px 15px;
+}
+
+/* Main container */
+.container {
+    background-color: white;
+    width: 350px;
+    max-width: 100%;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(70, 40, 120, 0.15);
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #e4e3e7;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #f80202;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* Main todo list */
+.todo-list {
+    list-style: none;
+    padding: 30px;
+}
+
+/* Individual tasks */
+.todo-list > li {
+    background-color: #dedbe3;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border-left: 4px solid #8654d8;
+}
+
+/* Checkbox */
+input[type="checkbox"] {
+    accent-color: #7541c8;
+    cursor: pointer;
+}
+
+/* Labels */
+label {
+    color: #333;
+    font-weight: bold;
+    margin-left: 8px;
+    cursor: pointer;
+}
+
+/* Sub-item list */
+.sub-item {
+    list-style: none;
+    padding-left: 28px;
+    margin-top: 12px;
+}
+
+/* Links */
+.sub-item-link {
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+/* Unvisited links */
+a:link {
+    color: #7541c8;
+}
+
+/* Visited links */
+a:visited {
+    color: #b05a9b;
+}
+
+/* Hover effect */
+a:hover {
+    color: #e67e22;
+}
+
+/* Focus effect */
+a:focus {
+    outline: 2px solid #e67e22;
+    outline-offset: 4px;
+}
+
+/* Active / clicked effect */
+a:active {
+    color: #e63946;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    color: #8654d8;
+    font-size: 13px;
+    margin-top: 25px;
+}
